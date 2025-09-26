@@ -1,0 +1,4 @@
+alimento1 = input("digite o primeiro alimento que levaria para a ilha:")
+alimento2 = input("digite o segundo alimento que levaria a ilha:")
+alimento3 = input("digite o segundo alimento que levaria a ilha:")
+print(f"você escolheu levar:{alimento1}, {alimento2}, {alimento3} para ailha.")

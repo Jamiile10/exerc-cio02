@@ -1,0 +1,4 @@
+nascimento = int(input("digite o ano de nascimento:"))
+atual = int(input("digite o ano atual"))
+idade = atual - nascimento
+print(f"você tem {idade} anos")

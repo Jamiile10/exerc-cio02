@@ -1,0 +1,12 @@
+nome = input("digite seu nome")
+produto =  input("digite o nome do produto")
+quantidade = int(input("digite a quantidade"))
+preco_unitaria = float(input("digite o preco unitaria (R$):"))
+valor_total = quantidade * preco_unitaria
+print("\n========== resumo do dia=======")
+print(f"cliente: {nome}")
+print(f"produto: {produto}")
+print(f"quantidade: {quantidade}")
+print(f"precounitario: R$ {preco_unitaria:.2f}")
+print(f"valor total: R$ {valor_total:.2f}")
+print("======================")

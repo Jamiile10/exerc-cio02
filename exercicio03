@@ -1,0 +1,4 @@
+nome=input("informe o nome: ")
+sobrenome=input("informe sobrenome:")
+print(f"olá, {nome} {sobrenome}! seja bem-vindo ao mundo!")
+

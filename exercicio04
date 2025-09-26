@@ -1,0 +1,3 @@
+cidade =input("digite o nome da cidade:")
+estado =input("digite a sigla do estado:")
+print(f"a cidade de {cidade} fica localizada no estado de {estado}.")
